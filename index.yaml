@@ -328,6 +328,20 @@ entries:
   cofide-connect:
   - apiVersion: v2
     appVersion: v0.74.0
+    created: "2026-12-11T15:53:06.377401438Z"
+    description: A Helm chart to deploy the Cofide Connect server to a Kubernetes
+      cluster
+    digest: 954a91d5b648ceb866688dfc947929ce429ea4eefea0da59936188e21a0a9772
+    maintainers:
+    - name: Cofide
+      url: https://cofide.io
+    name: cofide-connect
+    type: application
+    urls:
+    - https://github.com/cofide/helm-charts/releases/download/cofide-connect-0.33.3/cofide-connect-0.33.3.tgz
+    version: 0.33.3
+  - apiVersion: v2
+    appVersion: v0.74.0
     created: "2026-11-24T13:49:10.097220144Z"
     description: A Helm chart to deploy the Cofide Connect server to a Kubernetes
       cluster
@@ -3675,4 +3689,4 @@ entries:
     urls:
     - https://github.com/cofide/spiffe-helm-charts-hardened/releases/download/spire-nested-0.26.0/spire-nested-0.26.0.tgz
     version: 0.26.0
-generated: "2026-12-02T12:47:39.800937273Z"
+generated: "2026-12-11T15:53:06.377800148Z"
