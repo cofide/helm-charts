@@ -313,6 +313,16 @@ data:
                                 prefix: /proto.connect.trust_zone_service.v1alpha1.TrustZoneService/RegisterTrustZoneServer
                               # No user authentication is required as this is the trust zone server registering
                               requires: {}
+                            # The v1beta1 registrations are matched by exact path, so that the exemption does
+                            # not reach any other RPC under the /cofide. prefix below.
+                            - match:
+                                path: /cofide.trust_zone.v1beta1.TrustZoneService/RegisterCofideAgent
+                              # No user authentication is required as this is the Cofide Agent registering
+                              requires: {}
+                            - match:
+                                path: /cofide.trust_zone.v1beta1.TrustZoneService/RegisterTrustZoneServer
+                              # No user authentication is required as this is the trust zone server registering
+                              requires: {}
                             - match:
                                 prefix: /proto.connect
                               requires:
