@@ -592,6 +592,7 @@
         },
         "authzPolicyEngine": {
           "type": "string",
+          "enum": ["opa", "none"],
           "description": "The authorization policy engine to use."
         },
         "initialRBAC": {
